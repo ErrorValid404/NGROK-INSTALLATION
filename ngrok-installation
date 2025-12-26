@@ -1,0 +1,16 @@
+          ------NGROK INSTALLATION------
+
+Step 1 : Visit the Ngrok official website(https://ngrok.com) and do Login or Signup
+
+Step 2 : After that paste this commands in the terminal
+
+  [ curl -sSL https://ngrok-agent.s3.amazonaws.com/ngrok.asc \
+  | sudo tee /etc/apt/trusted.gpg.d/ngrok.asc >/dev/null \
+  && echo "deb https://ngrok-agent.s3.amazonaws.com bookworm main" \
+  | sudo tee /etc/apt/sources.list.d/ngrok.list \
+  && sudo apt update \
+  && sudo apt install ngrok ]
+
+Step 3 : And then add your authtoken to the default ngrok.yml configuration file. Which is shown in the ngrok official site after you logged in.
+
+Step 4 : Deploy it. Sample (ngrok http 80 , ngrok tcp 4444)
